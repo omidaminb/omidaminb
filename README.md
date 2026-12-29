@@ -1,8 +1,8 @@
 
-<h1 align="center">Hi 👋, I'm Omid Amin</h1>
+<h1 align="center">Hi , I'm Omid Amin Beidokhti</h1>
 <h3 align="center">Frontend Developer | React.js</h3>
 
-### 🛠️ Languages and Tools
+### 🛠️ Languages and Tools :
 
 <p align="left">
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
@@ -31,7 +31,7 @@
   </a>
 </p>
 
-**Libraries & Tools:**
+### 🧰 Libraries & Tools :
 
 - React Router
 - TanStack Query
