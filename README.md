@@ -4,7 +4,7 @@
 
 ### 🛠️ Languages and Tools :
 
-<p align="left">
+<p align="left" style="display: flex; gap: 10px;">
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
     <img src="https://skillicons.dev/icons?i=js" width="40" />
   </a>
