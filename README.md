@@ -1,21 +1,6 @@
 
 <h1 align="center">Hi 👋, I'm Omid Amin</h1>
 <h3 align="center">Frontend Developer | React.js</h3>
-
-<p align="center">
-  Passionate about building modern, responsive and user-friendly web applications.
-</p>
-
----
-
-### 👨‍💻 About Me
-
-- 🌱 Focused on **React.js** and modern frontend development.
-- 💻 Interested in building reusable components and scalable applications.
-- 🔧 Experienced in working with REST APIs, state management and form validation.
-- 🚀 Currently learning **Next.js**.
-- 🎯 Always looking to improve my skills and build better web experiences.
-
 ---
 
 ### 🛠️ Languages and Tools
@@ -57,31 +42,6 @@
 - Zustand
 - React Hook Form
 - Zod
-- MSW (Mock Service Worker)
-- i18next
-
----
-
-### 🚀 Featured Projects
-
-**1. LMS – Learning Management System**
-
-- Course and category management.
-- Filtering, pagination and infinite scrolling.
-- Reusable custom hooks and form components.
-- API mocking with MSW.
-- Server state management with TanStack Query.
-
-**Tech Stack:** React, Vite, React Router, TanStack Query, React Hook Form, MSW.
-
-**2. Classbon – Admin Dashboard**
-
-- Bilingual Persian/English interface.
-- RTL/LTR layout support.
-- Form management and validation.
-- API mocking and network delay simulation.
-
-**Tech Stack:** React, i18next, React Hook Form, Zod, MSW.
 
 ---
 
