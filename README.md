@@ -1,7 +1,6 @@
 
 <h1 align="center">Hi 👋, I'm Omid Amin</h1>
 <h3 align="center">Frontend Developer | React.js</h3>
----
 
 ### 🛠️ Languages and Tools
 
@@ -24,9 +23,6 @@
   <a href="https://www.w3.org/Style/CSS/">
     <img src="https://skillicons.dev/icons?i=css" width="40" />
   </a>
-  <a href="https://nextjs.org/">
-    <img src="https://skillicons.dev/icons?i=nextjs" width="40" />
-  </a>
   <a href="https://git-scm.com/">
     <img src="https://skillicons.dev/icons?i=git" width="40" />
   </a>
@@ -42,18 +38,3 @@
 - Zustand
 - React Hook Form
 - Zod
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=omidaminb&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=omidaminb&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
-
----
-
-<p align="center">
-  <i>Always learning, always building. 🚀</i>
-</p>
