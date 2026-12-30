@@ -31,10 +31,13 @@
 
 ### 🚀 What's Next
 
+- TypeScript
 - React 19
 - Next.js
 
 <p align="left">
+    <a href="https://www.typescriptlang.org/"><img src="https://skillicons.dev/icons?i=ts" width="40" alt="TypeScript" /></a>
+  &nbsp;
   <a href="https://react.dev/blog/2024/12/05/react-19"><img src="https://skillicons.dev/icons?i=react" width="40" alt="React 19" /></a>
   &nbsp;
   <a href="https://nextjs.org/"><img src="https://skillicons.dev/icons?i=nextjs" width="40" alt="Next.js" /></a>
